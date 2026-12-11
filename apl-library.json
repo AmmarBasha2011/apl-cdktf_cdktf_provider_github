@@ -1,0 +1,20 @@
+{
+  "name": "cdktf_cdktf_provider_github",
+  "package": "cdktf-cdktf-provider-github",
+  "version": "1.0.0",
+  "title": "مكتبة cdktf_cdktf_provider_github للغة APL",
+  "description": "مكتبة cdktf_cdktf_provider_github للغة APL. كلمات عربية للغة APL تلف حزمة cdktf_cdktf_provider_github.",
+  "entry": "cdktf_cdktf_provider_github_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cdktf-cdktf-provider-github"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cdktf_cdktf_provider_github"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cdktf_cdktf_provider_github"
+}
