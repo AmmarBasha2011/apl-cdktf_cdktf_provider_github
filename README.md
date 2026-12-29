@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة cdktf_cdktf_provider_github للغة APL
 
 مكتبة cdktf_cdktf_provider_github للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cdktf_cdktf_provider_github`.
